@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-21
+
+### Changed
+
+- Updated `oxc-parser` from 0.154 to 0.163.
+
 ## [0.2.0] - 2026-10-21
 
 ### Changed
@@ -61,6 +67,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Programmatic transform API (`@nyawave/baked-icons/transform`).
 - Deterministic SVG id rewriting for hydration-safe SSR / RSC rendering.
 
-[Unreleased]: https://github.com/nyawave/baked-icons/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/nyawave/baked-icons/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/nyawave/baked-icons/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/nyawave/baked-icons/compare/0.1.0...v0.2.0
 [0.1.0]: https://github.com/nyawave/baked-icons/releases/tag/0.1.0
