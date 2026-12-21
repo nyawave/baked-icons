@@ -5,8 +5,6 @@ updates:
     schedule:
       interval: weekly
     groups:
-      dev-dependencies:
-        dependency-type: development
       examples:
         patterns:
           - next
@@ -15,6 +13,8 @@ updates:
           - vite
           - '@vitejs/*'
           - '@iconify-json/*'
+      dev-dependencies:
+        dependency-type: development
 
   - package-ecosystem: github-actions
     directory: /
